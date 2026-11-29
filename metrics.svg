@@ -32,20 +32,20 @@ h2, h3 { color: #6c6cfe !important; }</style>
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -139,12 +139,12 @@ h2, h3 { color: #6c6cfe !important; }</style>
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="195.12401987653476" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="195.12401987653476" y="0" width="170.63489407201334" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="365.7589139485481" y="0" width="62.18149278523813" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="427.94040673378623" y="0" width="13.503460466807608" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="441.44386720059384" y="0" width="10.995880369335763" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="452.4397475699296" y="0" width="7.560252430070384" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="195.10378730357547" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="195.10378730357547" y="0" width="170.6172007970086" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="365.72098810058407" y="0" width="62.1750451341991" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="427.89603323478315" y="0" width="13.515011012264374" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="441.4110442470475" y="0" width="11.028333903703764" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="452.43937815075134" y="0" width="7.560621849248737" height="8" fill="#663399"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -156,7 +156,7 @@ h2, h3 { color: #6c6cfe !important; }</style>
                                 Python
                             </div>
                             <small>
-                                <div>42.42%</div>
+                                <div>42.41%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -178,7 +178,7 @@ h2, h3 { color: #6c6cfe !important; }</style>
                                 TypeScript
                             </div>
                             <small>
-                                <div>2.39%</div>
+                                <div>2.4%</div>
                             </small>
                         </div>
                     </section>
